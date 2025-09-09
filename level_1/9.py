@@ -1,8 +1,6 @@
-from constants import ___
 
-
-def is_correct_int(raw_int: ___) -> ___:
-    pass
+def is_correct_int(raw_int: str|None) -> bool:
+    return  bool()
 
 
 if __name__ == "__main__":
