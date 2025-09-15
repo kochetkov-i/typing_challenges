@@ -1,5 +1,5 @@
 
-def is_correct_int(raw_int: str|None) -> bool:
+def is_correct_int(raw_int: str | None) -> bool:
     return  bool()
 
 

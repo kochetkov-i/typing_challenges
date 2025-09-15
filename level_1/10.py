@@ -1,5 +1,5 @@
 
-def stringify(value: str|int|float|None) -> str:
+def stringify(value: str | int | float | None) -> str:
     return str()
 
 

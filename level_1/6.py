@@ -1,5 +1,5 @@
 
-def is_loan_amount_too_big(loan_amount_usd: int, max_loan_amount_for_user_usd: int|None) -> bool:
+def is_loan_amount_too_big(loan_amount_usd: int, max_loan_amount_for_user_usd: int | None) -> bool:
     return bool()
 
 

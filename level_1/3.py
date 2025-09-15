@@ -1,5 +1,5 @@
 
-def compose_full_name(first_name: str, last_name: str, middle_name: str|None) -> str:
+def compose_full_name(first_name: str, last_name: str, middle_name: str | None) -> str:
     return str()
 
 
