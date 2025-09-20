@@ -1,9 +1,10 @@
 import datetime
+import decimal
 
 from constants import ___
 
 
-def parse_receipt(raw_receipt: ___) -> ___:
+def parse_receipt(raw_receipt: str) -> tuple[int, datetime.datetime, list[tuple[str, int, decimal.Decimal]]]:
     pass
 
 
