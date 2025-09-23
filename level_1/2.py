@@ -1,8 +1,7 @@
-from constants import ___
 
 
-def is_adult(age: ___, country_name: ___) -> ___:
-    pass
+def is_adult(age: int, country_name: str) -> bool:
+    return bool()
 
 
 if __name__ == "__main__":
