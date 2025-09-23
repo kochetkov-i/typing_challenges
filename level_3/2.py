@@ -1,7 +1,11 @@
 from constants import ___
+from typing import TypedDict
 
 
-def calculate_total_spent_for_user(user: ___) -> ___:
+UserTransactionsData = TypedDict('UserTransactionsData', {'name': str, 'age': int, 'transactions_sums': list[int]})
+
+
+def calculate_total_spent_for_user(user: UserTransactionsData) -> int:
     # попробуй тут воспользовать typing.TypedDict
     pass
 
